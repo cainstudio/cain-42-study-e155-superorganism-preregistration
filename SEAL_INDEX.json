@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e155-superorganism-preregistration-2026-11-23": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e155-superorganism-preregistration-2026-11-23/",
+   "decision_id": "fd_1fc8e3ad5f0e4f8fa870a4a4",
+   "ip_flagged": 0,
+   "merkle_root": "b95afb1137ac2445876da0066c7ff38705538da9bce66fe9daba6253f483f228",
+   "seal_label": "OMEGA-000000086",
+   "seal_number": 86,
+   "sealed_at": "2026-11-23T21:15:43Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e155_prereg.py: exit 0 \u00b7 5/5 checks passed"
+  }
+ }
+}
